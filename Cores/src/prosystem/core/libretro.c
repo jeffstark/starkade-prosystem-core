@@ -584,7 +584,7 @@ bool retro_load_game(const struct retro_game_info *info)
    else
       sprintf(biospath, "%s%c%s", system_directory_c, slash, "7800 BIOS (U).rom");
    
-   if (bios_Load(biospath))
+   if (0 && bios_Load(biospath))
       bios_enabled = true;
 
    prosystem_Reset();
